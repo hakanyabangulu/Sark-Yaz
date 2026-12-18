@@ -1,0 +1,32 @@
+[
+  {
+    "id": "count-on-me",
+    "title": "Count on Me",
+    "artist": "Bruno Mars",
+    "level": "A1",
+    "file": "/songs/count-on-me.mp3",
+    "duration": 205,
+    "youtubeId": "6k8cpUkKK4c",
+    "language": "en"
+  },
+  {
+    "id": "yellow",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "level": "A2",
+    "file": "/songs/yellow.mp3",
+    "duration": 269,
+    "youtubeId": "yKNxeF4KMsY",
+    "language": "en"
+  },
+  {
+    "id": "perfect",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "level": "B1",
+    "file": "/songs/perfect.mp3",
+    "duration": 263,
+    "youtubeId": "1UQzJfsT2eo",
+    "language": "en"
+  }
+]
